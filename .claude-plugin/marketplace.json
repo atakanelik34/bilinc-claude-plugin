@@ -1,0 +1,15 @@
+{
+  "name": "bilinc",
+  "description": "Bilinc for Claude: verifiable long-term memory shared across your agents and tools.",
+  "owner": {
+    "name": "ReARC Labs Inc.",
+    "email": "atakan@rearclabs.com"
+  },
+  "plugins": [
+    {
+      "name": "bilinc",
+      "source": "./",
+      "description": "Recall past decisions, save new facts, import existing rules into memory, and review or roll back every change."
+    }
+  ]
+}

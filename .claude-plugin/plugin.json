@@ -1,7 +1,7 @@
 {
   "name": "bilinc",
   "displayName": "Bilinc",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Verifiable long-term memory for Claude via the Bilinc remote MCP server: recall past decisions, save new facts, and review or roll back every change.",
   "author": {
     "name": "ReARC Labs",
@@ -17,7 +17,8 @@
     "agent-memory",
     "mcp",
     "snapshot",
-    "rollback"
+    "rollback",
+    "import"
   ],
   "mcpServers": {
     "bilinc": {

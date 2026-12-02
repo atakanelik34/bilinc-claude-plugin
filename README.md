@@ -12,6 +12,7 @@ Nothing is installed or run on your machine: the plugin points Claude at Bilinc'
 
 - The `bilinc` MCP server: `https://mcp.bilinc.space/mcp` (Streamable HTTP, OAuth 2.1)
 - The `bilinc-memory` skill, which tells Claude when and how to use the memory tools
+- The `bilinc-import` skill, which loads the rules and decisions you already keep in `CLAUDE.md`, `AGENTS.md`, Cursor rules and decision records into Bilinc, after showing you a preview and saving a checkpoint first. Ask Claude: "Import this project's rules into Bilinc."
 
 ## Tools
 
@@ -30,7 +31,10 @@ Nothing is installed or run on your machine: the plugin points Claude at Bilinc'
 
 ## Setup
 
-1. Install the plugin.
+1. Install the plugin:
+   ```
+   /plugin install bilinc --marketplace ReARCLabs/bilinc-claude-plugin
+   ```
 2. Run `/mcp`, choose `bilinc` and select **Authenticate**.
 3. Sign in on bilinc.space and approve the connection. You choose **Read only** or **Read & write**; a read-only connection never sees the write tools.
 
