@@ -33,7 +33,8 @@ Nothing is installed or run on your machine: the plugin points Claude at Bilinc'
 
 1. Install the plugin:
    ```
-   /plugin install bilinc --marketplace ReARCLabs/bilinc-claude-plugin
+   /plugin marketplace add ReARCLabs/bilinc-claude-plugin
+   /plugin install bilinc@bilinc-claude
    ```
 2. Run `/mcp`, choose `bilinc` and select **Authenticate**.
 3. Sign in on bilinc.space and approve the connection. You choose **Read only** or **Read & write**; a read-only connection never sees the write tools.
