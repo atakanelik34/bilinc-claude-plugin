@@ -1,0 +1,12 @@
+[
+  {"id":"other","title":"Unrelated","current_node":"a","mapping":{
+    "a":{"parent":null,"message":{"author":{"role":"user"},"content":{"parts":["Other chat"]}}}
+  }},
+  {"conversation_id":"demo","title":"Planning","current_node":"new","mapping":{
+    "root":{"parent":null,"message":null},
+    "u":{"parent":"root","message":{"author":{"role":"user"},"content":{"content_type":"multimodal_text","parts":["Try $40",{"asset_pointer":"not text"}]}}},
+    "old":{"parent":"u","message":{"author":{"role":"assistant"},"content":{"parts":["Inactive $90"]}}},
+    "thinking":{"parent":"u","message":{"author":{"role":"assistant"},"content":{"content_type":"thoughts","parts":["Internal notes"]}}},
+    "new":{"parent":"thinking","message":{"author":{"role":"assistant"},"create_time":1700000000.5,"content":{"content_type":"text","parts":["Suggest $25"]}}}
+  }}
+]

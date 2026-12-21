@@ -6,13 +6,14 @@ Connects Claude to [Bilinc](https://bilinc.space), verifiable long-term memory f
 
 - A Bilinc account at https://bilinc.space (free plan available, no card required)
 
-Nothing is installed or run on your machine: the plugin points Claude at Bilinc's remote MCP server.
+The plugin points Claude at Bilinc's remote MCP server. The one thing that runs on your machine is a small Python script (Python 3.10+, standard library only), and only when you ask Claude to read a transcript file.
 
 ## What it adds
 
 - The `bilinc` MCP server: `https://mcp.bilinc.space/mcp` (Streamable HTTP, OAuth 2.1)
 - The `bilinc-memory` skill, which tells Claude when and how to use the memory tools
 - The `bilinc-import` skill, which loads the rules and decisions you already keep in `CLAUDE.md`, `AGENTS.md`, Cursor rules and decision records into Bilinc, after showing you a preview and saving a checkpoint first. Ask Claude: "Import this project's rules into Bilinc."
+  - It can also read one transcript you name (a meeting, ChatGPT, Claude Code, Codex or Cursor export) and draft a list of claims, each with its citation. This part runs on your machine and saves nothing. Saving those claims to Bilinc is in limited rollout: where your workspace does not have it, Claude stops after the draft and says so.
 
 ## Tools
 
@@ -43,7 +44,7 @@ You can disconnect at any time from **Connected apps** in the Bilinc dashboard.
 
 ## Data and privacy
 
-- **What it runs:** nothing locally. Claude connects to `https://mcp.bilinc.space/mcp` over HTTPS with an OAuth token that only works for that server.
+- **What it runs:** the transcript script described above, only on the files you name; it makes no network calls. For everything else Claude connects to `https://mcp.bilinc.space/mcp` over HTTPS with an OAuth token that only works for that server.
 - **What it sends:** when Claude calls a Bilinc tool, the tool's arguments (memory keys, values, queries, checkpoint parameters) go to Bilinc. Nothing else from your machine is sent.
 - **Where data is stored:** in your Bilinc workspace, isolated from every other workspace. Every change is versioned, and `forget` removes a memory from recall. Retention and deletion are described in the privacy policy.
 - Privacy policy: https://bilinc.space/privacy

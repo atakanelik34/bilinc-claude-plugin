@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-19",
+  "turns": [
+    {"turn": 2, "speaker": "Mo", "text": "Mosswick currently uses $40."},
+    {"turn": 14, "speaker": "Rina", "text": "I propose $25 for Mosswick. Let's review it."},
+    {"turn": 16, "speaker": "Mo", "text": "Route $30 to review."}
+  ]
+}

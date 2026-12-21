@@ -1,0 +1,6 @@
+{"type":"system","message":{"role":"user","content":"Hidden"}}
+{"type":"user","sessionId":"demo","message":{"role":"user","content":"Try $40"}}
+{"type":"assistant","message":{"role":"assistant","content":[{"type":"tool_use","text":"Tool call"}]}}
+{"type":"user","message":{"role":"user","content":[{"type":"tool_result","content":"Tool result"}]}}
+{"type":"user","isMeta":true,"message":{"role":"user","content":"Hidden metadata"}}
+{"type":"assistant","timestamp":"2023-11-14T22:13:20Z","message":{"role":"assistant","content":[{"type":"thinking","text":"Internal"},{"type":"text","text":"Suggest $25"}]}}

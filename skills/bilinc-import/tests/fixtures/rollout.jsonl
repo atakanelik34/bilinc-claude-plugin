@@ -1,0 +1,8 @@
+{"type":"session_meta","payload":{"id":"rollout-demo"}}
+{"type":"response_item","payload":{"type":"message","role":"developer","content":[{"type":"input_text","text":"Hidden"}]}}
+{"type":"event_msg","payload":{"type":"user_message","message":"Try $40"}}
+{"type":"response_item","payload":{"type":"message","role":"user","content":[{"type":"input_text","text":"Try $40"}]}}
+{"type":"response_item","payload":{"type":"reasoning","summary":[{"type":"summary_text","text":"Internal"}]}}
+{"type":"response_item","payload":{"type":"function_call_output","output":"Tool result"}}
+{"type":"event_msg","payload":{"type":"agent_message","message":"Suggest $25"}}
+{"timestamp":"2023-11-14T22:13:20Z","type":"response_item","payload":{"type":"message","role":"assistant","content":[{"type":"output_text","text":"Suggest $25"}]}}
