@@ -50,7 +50,7 @@ For your first check, choose a harmless fact you want Claude to remember. Try th
 
 > Check my Bilinc workspace and access with me. Look up the exact key `demo.color`. If the key is unused and you can write, save “teal” once. Read it back and show the value, source and version. Ask me before changing an existing entry.
 
-With read-only access, choose a key you have permission to read. An empty result confirms no match for that check. Each search or save can use credits.
+With read-only access, choose a key you have permission to read. After a successful search with no match, expect “Connected for reading. No matching memory was returned.” If the search fails, check the connection before trying again. Each search or save can use credits.
 
 Open a new chat and ask for the same key without the answer.
 

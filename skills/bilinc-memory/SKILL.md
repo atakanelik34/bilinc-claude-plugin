@@ -21,8 +21,8 @@ Bilinc stores memories in the user's Bilinc workspace through the `bilinc` remot
 ## Check the connection when asked to set up or verify Bilinc
 
 - Use the existing connection. Call `status` and confirm workspace and access with the user. If several connections are present, ask which one to use. Leave configuration and permissions unchanged.
-- For the first check, agree on a harmless fact and a key. Explain that searches and saves can use credits. Use `recall` and look for the exact key. If the result is truncated or ambiguous, check the workspace memory list before deciding a key is unused.
-- With read-only access, check an existing permitted key. If nothing matches, report that the connection works and the memory is unverified. Stop there.
+- For the first check, agree on a harmless fact and a key. Explain that searches and saves can use credits. Use `recall` and look for the exact key. If the result is truncated or ambiguous, stop and ask the user to check the exact key under Memory in the workspace dashboard before writing.
+- With read-only access, check an existing permitted key. If the search succeeds and nothing matches, say “Connected for reading. No matching memory was returned.” If the search fails or is unavailable, report that the read is unverified and stop.
 - For an approved new key, call `remember` once. If the key exists, report a match or ask before changing it. After an interrupted write, read before considering another write.
 - Use `recall` again. Compare the actual value and version with the saved entry. Report its source and version when available. Say which fields are missing if you cannot verify them.
 - To check a fresh session, offer the user a prompt for a new chat with only the workspace and key, without the answer. A second app is optional.

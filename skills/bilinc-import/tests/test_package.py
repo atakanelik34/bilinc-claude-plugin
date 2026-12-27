@@ -37,6 +37,9 @@ def test_setup_reuses_a_connection_and_verifies_an_exact_read():
         assert "source and version" in text
         assert "new chat" in text
         assert "without the answer" in text
+        assert "Connected for reading. No matching memory was returned." in text
+    assert "ask the user" in guide
+    assert "Memory" in guide and "dashboard" in guide
     assert "expected_version" in guide
     assert "interrupted" in guide
     assert "https://bilinc.space/start" in readme
