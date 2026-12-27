@@ -23,3 +23,20 @@ def test_plugin_install_matches_its_source_and_transport():
         "url": "https://mcp.bilinc.space/mcp",
     }
     assert manifest["mcpServers"][name]["url"] in readme
+
+
+
+def test_setup_reuses_a_connection_and_verifies_an_exact_read():
+    readme = (ROOT / "README.md").read_text()
+    guide = (ROOT / "skills/bilinc-memory/SKILL.md").read_text()
+    for text in (readme, guide):
+        assert text.index("`status`") < text.index("first check")
+        assert "existing connection" in text
+        assert "read-only" in text
+        assert "exact key" in text
+        assert "source and version" in text
+        assert "new chat" in text
+        assert "without the answer" in text
+    assert "expected_version" in guide
+    assert "interrupted" in guide
+    assert "https://bilinc.space/start" in readme

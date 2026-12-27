@@ -32,6 +32,10 @@ The plugin points Claude at Bilinc's remote MCP server. The one thing that runs 
 
 ## Setup
 
+Open `/mcp` first. If Bilinc is already there, use the existing connection and ask Claude to call `status`. Check the workspace and access. If two entries point at Bilinc, choose the one you intend to use before continuing. You can use the [standard setup](https://bilinc.space/start) without this plugin. Installing it also adds the memory and import skills.
+
+If you have no connection yet and want the plugin, follow these steps.
+
 1. Install the plugin:
    ```
    /plugin marketplace add ReARCLabs/bilinc-claude-plugin
@@ -40,7 +44,21 @@ The plugin points Claude at Bilinc's remote MCP server. The one thing that runs 
 2. Run `/mcp`, choose `bilinc` and select **Authenticate**.
 3. Sign in on bilinc.space and approve the connection. You choose **Read only** or **Read & write**; a read-only connection never sees the write tools.
 
-You can disconnect at any time from **Connected apps** in the Bilinc dashboard.
+### Verify a memory
+
+For your first check, choose a harmless fact you want Claude to remember. Try this request.
+
+> Check my Bilinc workspace and access with me. Look up the exact key `demo.color`. If the key is unused and you can write, save “teal” once. Read it back and show the value, source and version. Ask me before changing an existing entry.
+
+With read-only access, choose a key you have permission to read. An empty result confirms no match for that check. Each search or save can use credits.
+
+Open a new chat and ask for the same key without the answer.
+
+> Use Bilinc in my chosen workspace to look up the exact key `demo.color`. Show its value, source and version if present.
+
+Compare the returned value and version. You can repeat this read in another app connected to the same workspace.
+
+You can revoke Bilinc access from **Connected apps** in the dashboard. Removing the plugin locally leaves server access to be checked separately.
 
 ## Data and privacy
 
