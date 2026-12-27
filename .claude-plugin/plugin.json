@@ -10,7 +10,7 @@
   },
   "homepage": "https://bilinc.space",
   "icon": "./.claude-plugin/icon.png",
-  "repository": "https://github.com/ReARCLabs/bilinc",
+  "repository": "https://github.com/ReARCLabs/bilinc-claude-plugin",
   "license": "MIT",
   "keywords": [
     "memory",
